@@ -1,4 +1,5 @@
-package.json dependencies on the `worldwindjs` repo are supported:
+## Node Package Manager (npm) examples
+WorldWindJS supports package.json dependencies on the __worldwindjs__ GitHub repo:
 
 ### On a tag
 ```
