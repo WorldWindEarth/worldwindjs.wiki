@@ -1,4 +1,6 @@
-Content Delivery Network (CDN) examples for WorldWindJS
+## Content Delivery Network (CDN) examples for WorldWindJS.
+
+The following CDN providers use WorldWindJS libraries (and image resources) found in [NPM](https://www.npmjs.com/package/worldwindjs). Use an appropriate version that matches a version in the NPM repository.
 
 ### unpkg.com example
 ```
