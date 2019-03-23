@@ -4,13 +4,13 @@ WorldWindJS supports package.json dependencies on the __worldwindjs__ GitHub rep
 ### On a tag
 ```
   "dependencies": {
-    "worldwindjs": "git+https://github.com/emxsys/worldwindjs.git#semver:v1.5.90"
+    "worldwindjs": "git+https://github.com/WorldWindEarth/worldwindjs.git#semver:v1.7.0"
   },
 ```
 
 ### On a branch
 ```
   "dependencies": {
-    "worldwindjs": "git+https://github.com/emxsys/worldwindjs.git#develop"
+    "worldwindjs": "git+https://github.com/WorldWindEarth/worldwindjs.git#develop"
   },
 ```
