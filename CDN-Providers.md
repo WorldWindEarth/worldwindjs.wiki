@@ -4,10 +4,10 @@ The following CDN providers use WorldWindJS libraries (and image resources) foun
 
 ### unpkg.com example
 ```
-<script src="https://unpkg.com/worldwindjs@1.5.90/build/dist/worldwind.min.js"></script>
+<script src="https://unpkg.com/worldwindjs@1.7.0/build/dist/worldwind.min.js"></script>
 ```
 
 ### jsDelivr example
 ```
-<script src="https://cdn.jsdelivr.net/npm/worldwindjs@1.5.90/build/dist/worldwind.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/worldwindjs@1.7.0/build/dist/worldwind.min.js"></script>
 ```
